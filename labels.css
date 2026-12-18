@@ -1,0 +1,34 @@
+/* Gmail-style colored category labels (one color per category; amber stays reserved for Needs approval) */
+.cat{border:0!important;font-weight:600!important}
+.cat-lead{background:#E3EEFF!important;color:#1A56C4!important}
+.cat-urgent{background:#FDE7E7!important;color:#B3261E!important}
+.cat-billing{background:#DFF3EF!important;color:#0F6E5E!important}
+.cat-spam{background:#EEF0F3!important;color:#5B6472!important}
+.cat-client{background:#EFEAFB!important;color:#6237B8!important}
+.cat-vendor{background:#FBE7F1!important;color:#A02D66!important}
+i.tag.cat-lead{background:#3B7BEF!important}i.tag.cat-urgent{background:#E0453A!important}i.tag.cat-billing{background:#16A085!important}
+i.tag.cat-spam{background:#9AA3B0!important}i.tag.cat-client{background:#8A5CE6!important}i.tag.cat-vendor{background:#D9468C!important}
+/* Needs approval: raised-hand icon + text (a person decides) */
+.na{display:inline-flex!important;align-items:center;gap:5px;white-space:nowrap}
+.na .nai{width:13px;height:13px;flex:none;fill:none;stroke:currentColor;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}
+.chip.amb.na,.flag.na{background:#FFF1CC!important;color:#8A5A00!important;box-shadow:inset 0 0 0 1px rgba(214,150,20,.35)!important;font-weight:600!important;letter-spacing:0!important;text-transform:none!important}
+/* category icons on every label chip; sidebar dots become colored icons (Gmail-label style) */
+.cic{display:inline-flex!important;align-items:center;gap:4px}
+.cic .cai{width:12px;height:12px;flex:none;fill:none;stroke:currentColor;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+.cic.cat-urgent .cai{fill:currentColor;stroke-width:1}
+i.tag.cdot{width:16px!important;height:16px!important;flex:0 0 16px!important;border-radius:0!important;background:none!important;box-shadow:none!important;margin:0!important;display:inline-grid;place-items:center}
+i.tag.cdot .cai{width:15px;height:15px;fill:none;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+i.tag.cdot.cat-lead .cai{stroke:#3B7BEF}i.tag.cdot.cat-client .cai{stroke:#8A5CE6}i.tag.cdot.cat-urgent .cai{stroke:#E0453A;fill:#E0453A}
+i.tag.cdot.cat-billing .cai{stroke:#16A085}i.tag.cdot.cat-vendor .cai{stroke:#D9468C}i.tag.cdot.cat-spam .cai{stroke:#9AA3B0}
+i.tag.cdot.hand{animation:none}
+i.tag.cdot.hand .cai{stroke:#D4900F;fill:none}
+.cic .cai{stroke-width:1.6}
+/* Needs-approval banner in the hero reading pane: icon tile + title + reason + owner row */
+.win .ban.b2{display:flex!important;align-items:flex-start;gap:12px;padding:14px 16px!important;background:#FFF8E6!important;border:1px solid #F3D48A!important;border-radius:12px!important}
+.win .ban.b2 .bic{flex:none;width:32px;height:32px;border-radius:9px;background:#FFE7A8;display:grid;place-items:center}
+.win .ban.b2 .bic svg{width:18px;height:18px;fill:none;stroke:#9A6400;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}
+.win .ban.b2 .bt{min-width:0;display:grid;gap:3px}
+.win .ban.b2 .bh{font-size:12px;font-weight:700;color:#9A6400;letter-spacing:.01em;text-transform:none}
+.win .ban.b2 .br{font-size:15px;font-weight:600;color:#3D2A00;line-height:1.35}
+.win .ban.b2 .bo{display:flex;flex-wrap:wrap;align-items:center;gap:6px;margin-top:5px;font-size:13px;color:#7A5A1A}
+.win .ban.b2 .bo .staff{margin:0!important}

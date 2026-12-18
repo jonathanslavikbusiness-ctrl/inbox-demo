@@ -1,0 +1,48 @@
+/* FAQ accordion (progressive: only when faq.js runs) */
+.faqx .c{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);gap:0 72px;align-items:start}
+.faqx .fl{position:sticky;top:96px}
+.faqx .fsub{margin-top:12px;color:var(--slate);font-size:16px;line-height:25px;max-width:280px}
+.faqx .faq{display:block;margin-top:0;border-bottom:1px solid var(--line)}
+.faqx .faq>div{padding:0;border-top:1px solid var(--line)}
+.faqx .faq button{all:unset;box-sizing:border-box;display:flex;width:100%;align-items:center;justify-content:space-between;gap:24px;padding:22px 0;cursor:pointer;font:600 18px/26px "Schibsted Grotesk",var(--ui);color:var(--ink)}
+.faqx .faq button:focus-visible{outline:2px solid var(--ink);outline-offset:4px;border-radius:4px}
+.faqx .faq button:hover .q{opacity:.72}
+.faqx .pm{position:relative;flex:0 0 28px;height:28px;border-radius:50%;background:#fff;border:1px solid var(--line);transition:background .25s,border-color .25s}
+.faqx .pm::before,.faqx .pm::after{content:"";position:absolute;left:50%;top:50%;width:11px;height:1.6px;background:var(--ink);border-radius:2px;transform:translate(-50%,-50%);transition:transform .35s cubic-bezier(.2,.7,.2,1)}
+.faqx .pm::after{transform:translate(-50%,-50%) rotate(90deg)}
+.faqx [aria-expanded="true"] .pm{background:var(--ink);border-color:var(--ink)}
+.faqx [aria-expanded="true"] .pm::before,.faqx [aria-expanded="true"] .pm::after{background:#fff}
+.faqx [aria-expanded="true"] .pm::after{transform:translate(-50%,-50%) rotate(0deg)}
+.faqx .ap{display:grid;grid-template-rows:0fr;transition:grid-template-rows .4s cubic-bezier(.2,.7,.2,1)}
+.faqx .ap>div{overflow:hidden;min-height:0}
+.faqx .ap p{margin:0;padding:0 56px 24px 0;opacity:0;transform:translateY(-4px);transition:opacity .3s ease,transform .3s ease}
+.faqx .open .ap{grid-template-rows:1fr}
+.faqx .open .ap p{opacity:1;transform:none;transition-delay:.08s}
+.faqx .fctl{all:unset;display:inline-block;cursor:pointer;margin-top:20px;font-size:14px;font-weight:600;color:var(--ink);text-decoration:underline;text-underline-offset:3px}
+@media(max-width:860px){.faqx .c{grid-template-columns:1fr}.faqx .fl{position:static}.faqx .faq{margin-top:24px}}
+@media (prefers-reduced-motion:reduce){.faqx .ap,.faqx .ap p,.faqx .pm::before,.faqx .pm::after{transition:none}}
+.faqx .faq .ap,.faqx .faq .ap>div{padding:0;border:0}
+
+/* grouped FAQ (topic headings + left topic menu) */
+.faqx .fgh{grid-column:1/-1;font-size:13px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:#6B7280;padding:28px 0 10px;scroll-margin-top:90px}
+.faqx .faq>.fgh:first-child{padding-top:0}
+.faqx .fnav{display:flex;flex-direction:column;gap:2px;margin-top:28px}
+.faqx .fnav a{display:flex;justify-content:space-between;align-items:center;padding:9px 12px;border-radius:10px;color:#3A4150;text-decoration:none;font-size:15px}
+.faqx .fnav a em{font-style:normal;font-size:12px;color:#8A919E;font-variant-numeric:tabular-nums}
+.faqx .fnav a:hover{background:rgba(20,23,31,.05)}
+.faqx .fnav a.on{background:#fff;color:#14171F;font-weight:600;box-shadow:0 1px 2px rgba(20,23,31,.08),0 0 0 1px rgba(20,23,31,.06)}
+@media(max-width:860px){.faqx .fnav{flex-direction:row;overflow-x:auto;overscroll-behavior-x:contain;gap:6px;margin-top:16px;scrollbar-width:none}.faqx .fnav a{flex:none;border:1px solid rgba(20,23,31,.1);border-radius:999px;padding:7px 12px;font-size:14px;gap:8px}}
+.faqx .fl,.faqx .faq{min-width:0}
+@media(max-width:860px){.faqx .fnav{max-width:100%;margin-right:0}.faqx .c{grid-template-columns:minmax(0,1fr)!important}}
+/* cleanup 12-18: calmer type + color, Apple-support style group headings */
+.faqx .fgh{font-size:21px;font-weight:700;letter-spacing:-.015em;text-transform:none;color:#14171F;padding:52px 0 14px;border:0}
+.faqx .faq>.fgh:first-child{padding-top:4px}
+.faqx .faq .q{font-weight:600;color:#14171F}
+.faqx .faq .ap p{color:#3A4150!important;font-size:16.5px;line-height:1.62;max-width:62ch}
+.faqx .faq .open .q{color:#14171F}
+.faqx .fsub{color:#5B6472}
+.faqx .fnav a{color:#5B6472}
+.faqx .fnav a.on{color:#14171F}
+.faqx .fnav a em{color:#9AA1AD}
+.faqx .faq>div.fgh{padding:52px 0 14px!important;border:0!important;margin:0!important;background:none!important}
+.faqx .faq>div.fgh:first-child{padding-top:4px!important}

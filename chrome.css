@@ -1,0 +1,6 @@
+/* macOS window controls: red close, yellow minimize, green zoom */
+.dots i:nth-child(1),.wb i:nth-child(1){background:#FF5F57!important;box-shadow:inset 0 0 0 .5px rgba(224,68,62,.9)!important}
+.dots i:nth-child(2),.wb i:nth-child(2){background:#FEBC2E!important;box-shadow:inset 0 0 0 .5px rgba(222,161,35,.9)!important}
+.dots i:nth-child(3),.wb i:nth-child(3){background:#28C840!important;box-shadow:inset 0 0 0 .5px rgba(26,171,41,.9)!important}
+#tested p.small:has(.tally){display:none}
+html.lite *,html.lite *::before,html.lite *::after{animation:none!important;transition:none!important;box-shadow:none!important;backdrop-filter:none!important;filter:none!important}html.lite .rv{opacity:1!important;transform:none!important}

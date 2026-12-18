@@ -1,0 +1,8 @@
+.close .csub{max-width:560px;margin:14px auto 0;font-size:18px;line-height:1.55;color:rgba(255,255,255,.78)}
+.close .crow{display:flex;gap:14px;justify-content:center;align-items:center;flex-wrap:wrap;margin-top:28px}
+.close .cbtn{all:unset;cursor:pointer;background:#fff;color:#14171F;font-weight:600;font-size:17px;padding:14px 26px;border-radius:999px;transition:transform .15s,box-shadow .15s}
+.close .cbtn:hover{transform:translateY(-1px);box-shadow:0 8px 22px rgba(0,0,0,.25)}
+.close .cbtn:focus-visible{outline:2px solid #FFD84D;outline-offset:3px}
+.close .btn.cord{margin:0!important;background:transparent!important;color:#fff!important;border:1px solid rgba(255,255,255,.35)!important;border-radius:999px!important}
+.close .cst{min-height:1.4em;margin:12px auto 0;max-width:560px;font-size:14px;color:rgba(255,255,255,.7)}
+@media(max-width:600px){.close .crow{flex-direction:column;align-items:stretch}.close .cbtn{text-align:center}}
