@@ -29,8 +29,9 @@ const hd=document.createElement('div');hd.className='obh';
 hd.innerHTML='<h3>Build your order</h3><ol class="osteps"><li><i>1</i>Pick a package</li><li><i>2</i>Add extras</li><li><i>3</i>Send your order</li></ol>';
 tbl.closest('#pk').before(hd);tbl.closest('#pk').before(cards);
 // compare table
+const cmpChk='<svg viewBox="0 0 22 22" aria-hidden="true"><circle cx="11" cy="11" r="11"/><path d="M6.5 11.3l3 2.9 6-6.4"/></svg>';
 tbl.querySelectorAll('tbody td:not(:empty)').forEach(td=>{const v=td.textContent.trim();if(td.closest('.act'))return;
- if(isYes(v)){td.innerHTML=chk+'<span style="font-size:0">'+v+'</span>';td.classList.add('mk')}else if(isNo(v)){td.textContent='—';td.classList.add('mk','no')}});
+ if(/^(yes|included)$/i.test(v)){td.innerHTML=cmpChk+'<span class="sr">Included</span>';td.classList.add('cyes')}else if(isNo(v)){td.innerHTML='<i aria-hidden="true"></i><span class="sr">Not included</span>';td.classList.add('cno')}});
 const pk=document.getElementById('pk');pk.style.display='block';
 const cmp=document.createElement('div');cmp.className='cmp';cmp.id='cmp';cmp.innerHTML='<div><div class="in2"></div></div>';
 cmp.querySelector('.in2').append(tbl);
